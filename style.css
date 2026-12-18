@@ -750,7 +750,7 @@ body {
   }
 
   .bottom-heart {
-    margin-top: clamp(8px, 1.7svh, 15px);
+    margin-top: 50px;
     gap: 12px;
   }
 
